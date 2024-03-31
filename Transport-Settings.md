@@ -6,6 +6,7 @@ Error_Interval = 60
 # MQTT Specific
 ```
 ###required
+Transport = MQTT
 Host
 Port 
 User
@@ -29,6 +30,8 @@ input_register_prefix =
 
 # ModBus
 ```
+###required
+protocol_version =
 Port = 
 BaudRate = 
 Address = 
