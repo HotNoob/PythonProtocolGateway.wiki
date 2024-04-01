@@ -38,7 +38,7 @@ BaudRate =
 Address = 
 ```
 
-### ModBus - analyze_protocol
+### analyze_protocol
 needs a lot of work. on the todo to improve. low priority
 ```
 analyze_protocol = true
@@ -61,5 +61,10 @@ holding register : 41 of 101
 
 the results above suggests that "growatt_2020_v1.24" is the most likely protocol for the inverter.
 
-### analyze_protocol_save_load = true
+### analyze_protocol_save_load
+```
+analyze_protocol = true
+analyze_protocol_save_load = true
+```
+When enabled, the analyzer will save dump files containing the raw data found while scanning
 
