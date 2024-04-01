@@ -45,6 +45,21 @@ if bridge is set to "broadcast", data will be broadcasted / sent over all config
 bridge = transport.mqtt
 ```
 
+### write_enabled 
+write_enabled allows writting to this transport if enabled. 
+many protocols have this disabled by default and require accurate registry maps to enable writing, as misconfiguration can have fatal unintended consequences. 
+by default mqtt allows writing.
+```
+write_enabled  = True
+```
+
+#Interval
+Interval ( seconds ), sets the frequency of how often data is actively read from a transport.
+If interval is not set, data is only sent passively as events occur. 
+```
+Interval = 10
+```
+
 # MQTT
 ```
 ###required
