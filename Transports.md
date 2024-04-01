@@ -1,7 +1,23 @@
 Coming v1.1.1
+
+A transport is configured by creating a configuration section, starting with "transport."
+```
+[transport.0]
+{transport config here}
+```
+or
+```
+[transport.growatt]
+{transport config here}
+```
+
+the section header is dual purpose and acts as naming mechanism for parameters like "bridge"
+
+
 # Base
 These are parameters that apply to all transports
 ```
+transport = 
 device_name = 
 manufacturer = 
 model =
@@ -11,6 +27,13 @@ write_enabled = False
 Interval = 10
 Error_Interval = 60
 ```
+### transport
+Transport is the type or method of reading and writing data
+```
+transport = modbus_rtu
+```
+
+
 ### device_name
 device_name is used as an identifier and is passed on where applicable.
 if left blank, device_name will be set to manufacturer + model
@@ -81,9 +104,10 @@ holding_register_prefix =
 input_register_prefix = 
 ```
 
-# ModBus
+# ModBus_RTU
 ```
 ###required
+transport = modbus_rtu
 protocol_version =
 Port = 
 BaudRate = 
