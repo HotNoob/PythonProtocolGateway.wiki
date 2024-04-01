@@ -11,6 +11,40 @@ write_enabled = False
 Interval = 10
 Error_Interval = 60
 ```
+### device_name
+device_name is used as an identifier and is passed on where applicable.
+if left blank, device_name will be set to manufacturer + model
+```
+device_name = My Solar Inverter 1
+```
+
+### manufacturer 
+manufacturer is used as an identifier and is passed on where applicable.
+```
+manufacturer = Growatt
+```
+
+### model
+model is used as an identifier and is passed on where applicable.
+```
+model = SPF 12000T
+```
+
+### serial_number
+serial_number is used as an identifier and is passed on where applicable.
+If left empty, serial number may be automatically fetched if protocol supports it. 
+``` 
+serial_number = 
+```
+
+### bridge
+bridge determines which transports to translate data to
+this value can be a csv to specify multiple transports
+if bridge is set to "broadcast", data will be broadcasted / sent over all configured transports
+```
+bridge = transport.mqtt
+```
+
 # MQTT
 ```
 ###required
