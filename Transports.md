@@ -1,6 +1,13 @@
 Coming v1.1.1
 # Base
+These are parameters that apply to all transports
 ```
+device_name = 
+manufacturer = 
+model =
+serial_number =
+bridge = 
+write_enabled = False
 Interval = 10
 Error_Interval = 60
 ```
@@ -19,10 +26,6 @@ discovery_topic = homeassistant
 
 ```
 ###optional
-device_name = 
-model =
-serial_number =
-
 Json = False
 Error_Topic = /error
 holding_register_prefix =
