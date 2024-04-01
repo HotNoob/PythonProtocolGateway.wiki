@@ -1,4 +1,4 @@
-##pace_bms_v1.3
+## pace_bms_v1.3
 ```
 transport=modbus_rtu
 protocol_version=pace_bms
