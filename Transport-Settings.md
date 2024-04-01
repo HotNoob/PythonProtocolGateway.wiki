@@ -1,9 +1,10 @@
 Coming v1.1.1
 # Base
+```
 Interval = 10
 Error_Interval = 60
-
-# MQTT Specific
+```
+# MQTT
 ```
 ###required
 Transport = MQTT
