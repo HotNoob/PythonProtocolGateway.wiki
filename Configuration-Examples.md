@@ -25,10 +25,10 @@ baudrate = 9600
 #the 'transport' that we want to share this with
 bridge = transport.1
 
-manufacturer = HDHK
-model = HDHK 16CH AC
+manufacturer = {{Your device's manufacturer here}}
+model = {{Your device's model number here}}
 #optional; leave blank to autofetch serial from device
-serial_number = HDHK777
+serial_number = 
 
 read_interval = 10
 error_interval = 60
@@ -77,10 +77,10 @@ baudrate = 9600
 #the 'transport' that we want to share this with
 bridge = transport.1
 
-manufacturer = HDHK
-model = HDHK 16CH AC
+manufacturer = {{Your device's manufacturer here}}
+model = {{Your device's model number here}}
 #optional; leave blank to autofetch serial from device
-serial_number = HDHK777
+serial_number = 
 
 read_interval = 10
 error_interval = 60
