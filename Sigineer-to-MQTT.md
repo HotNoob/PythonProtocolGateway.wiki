@@ -1,6 +1,6 @@
 ## Home Assistant Cards
 
-### Voltage
+### Voltage Card
 ![sigineer output](https://github.com/HotNoob/PythonProtocolGateway/assets/2180145/55900744-6aaf-4b44-bf3e-46976fdffce2)
 
 <details>
