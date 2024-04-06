@@ -7,6 +7,10 @@
 Follow configuration example for ModBus RTU to MQTT
 https://github.com/HotNoob/PythonProtocolGateway/wiki/Configuration-Examples#modbus-rtu-to-mqtt
 
+```
+protocol_version = v0.14
+```
+
 ## HomeAssistant Cards
 Here are some example cards. If you want to use them, you will have to change the variable names and others to reflect your configs. 
 
