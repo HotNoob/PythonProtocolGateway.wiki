@@ -1,3 +1,16 @@
+## Hardware
+1. USB-B or USB-A cable
+2. Connect usb cable.
+
+## Configuration
+Follow configuration example for ModBus RTU to MQTT
+https://github.com/HotNoob/PythonProtocolGateway/wiki/Configuration-Examples#modbus-rtu-to-mqtt
+
+```
+protocol_version = sigineer_v0.11
+```
+
+
 ## Home Assistant Cards
 
 ### Voltage Card
