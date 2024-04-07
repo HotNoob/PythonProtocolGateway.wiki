@@ -1,7 +1,7 @@
 CSV = comma seperated values... spreadsheets. 
 delimeter for csv can be , or ; ( not both )
 
-| variable name | data type | register |read command|documented name|description|writable|values |
+| variable name | data type | register|documented name|description|writable|values |
 | -- | -- | -- | -- | -- | -- | -- | -- |
 
 
