@@ -12,4 +12,5 @@ https://github.com/HotNoob/PythonProtocolGateway/wiki/Configuration-Examples#mod
 
 ```
 protocol_version = eg4_v58
+baud = 19200
 ```
