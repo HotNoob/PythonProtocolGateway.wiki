@@ -10,8 +10,7 @@ protocol_version = v0.14
 analyze_protocol = false
 write = false
 
-#in
-#was unit
+#modbus address
 address = 1
 port = {{serial port, likely /dev/ttyUSB0}}
 baudrate = 9600
