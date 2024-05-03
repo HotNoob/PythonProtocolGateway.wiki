@@ -58,6 +58,14 @@ byte offsets are specified with .#, # being the byte offset
 #.#
 ```
 
+#### writable
+mainly for registers / entries that support writing, such as the holding register for modbus
+
+```
+R = Read Only
+RD = Read Disabled
+W = Write
+```
 
 
 
