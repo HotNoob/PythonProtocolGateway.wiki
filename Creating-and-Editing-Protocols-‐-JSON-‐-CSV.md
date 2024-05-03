@@ -10,11 +10,14 @@ CSV = comma seperated values... spreadsheets.
 delimeter for csv can be , or ; ( not both )
 
 | variable name | data type | register|documented name|description|writable|values |
-| -- | -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- | -- | -- | 
 
 
 ### variable name
 provides a user-friendly name to work with, while retaining the original documented name; since a lot of variable names are up to interpretation. 
+
+### documented name
+Original variable name provided from protocol documention; when variable name is not specified, this name is used.
 
 ### data type
 Defines the expected data type for the register / map entry
@@ -40,5 +43,8 @@ For **ASCII**, register ranges can be defined:
 7~14
 ```
 a prefix of "r" will specify that the registers be "read" in backwards order. 
+
+
+
 
 
