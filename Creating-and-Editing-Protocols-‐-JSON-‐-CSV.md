@@ -44,6 +44,19 @@ For **ASCII**, register ranges can be defined:
 ```
 a prefix of "r" will specify that the registers be "read" in backwards order. 
 
+#### register bit
+bit offsets are specified with .b#, # being the bit offset
+
+```
+#.b#
+```
+
+#### register byte
+byte offsets are specified with .#, # being the byte offset
+
+```
+#.#
+```
 
 
 
