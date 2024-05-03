@@ -113,6 +113,22 @@ Port =
 BaudRate = 
 Address = 
 ```
+### port
+Port is the path to the communications port. on Windows this would be COM#, for Linux /dev/USBtty#
+these port numbers can change upon restarting, therefore alternatively, the port can be specified via hardware ids:
+```
+port = [0x1a86:0x7523::1-4]
+```
+
+The hardware ids format is:
+```
+[vendor id:product id:serial number:location]
+```
+
+for convience the hardware ids are outputted during script startup.
+```
+Serial Port : COM11 = [0x1a86:0x7523::1-4]
+```
 
 ### analyze_protocol
 needs a lot of work. on the todo to improve. low priority
