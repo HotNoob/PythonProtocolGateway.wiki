@@ -1,8 +1,15 @@
 ## Hardware
-1. USB to RS485 Adapter & RJ45 Ethernet cable ( or 3 wires )
+1. USB to RS485 Adapter (RJ45) from EG4 **or** USB to RS485 Adapter & RJ45 Ethernet cable ( or 3 wires ) 
 2. Connect RJ45 ethernet cable to an avaiable RS485/Modbus port:
 
 ![image](https://github.com/HotNoob/PythonProtocolGateway/assets/2180145/c387d8af-5864-4795-9958-3161d23501f1)
+
+<details>
+  <summary>Example Image</summary>
+  
+![327825986-94315fea-abad-4c9c-942d-aa5ad4b47802](https://github.com/HotNoob/PythonProtocolGateway/assets/2180145/f8bee2f2-4f7c-4fd8-a437-2f03af1ba2b0)
+
+</details>
 
 3. Connect appropriate wires to USB RS485 Adapter
 
