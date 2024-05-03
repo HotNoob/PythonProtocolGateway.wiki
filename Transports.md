@@ -11,6 +11,17 @@ or
 
 the section header is dual purpose and acts as naming mechanism for parameters like "bridge"
 
+### Custom Transport
+custom transports can be created by naming them name.custom and creating the appropriate .py file. 
+for example a custom mqtt transport:
+copy classes/transports/mqtt.py to classes/transports/mqtt.custom.py
+
+to use this custom transport:
+```
+transport=mqtt.custom
+```
+
+naming your transport with .custom will ensure that it won't be overwritten when updating. 
 
 # Base
 These are parameters that apply to all transports
