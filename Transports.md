@@ -114,7 +114,7 @@ BaudRate =
 Address = 
 ```
 ### port
-Port is the path to the communications port. on Windows this would be COM#, for Linux /dev/USBtty#
+Port is the path to the communications port. on Windows this would be COM#, for Linux /dev/ttyUSB#
 these port numbers can change upon restarting, therefore alternatively, the port can be specified via hardware ids (v1.1.2+):
 ```
 port = [0x1a86:0x7523::1-4]
