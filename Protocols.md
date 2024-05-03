@@ -14,6 +14,14 @@ in the configuration for your transport:
 protocol_version = eg4_v58.custom
 ```
 
+## Protocol Configuration - CSV / JSON
+{protocol_name}.json contains default settings, releated to the transport.
+{protocol_name}.{registry_type}_registry_map.csv contains configuration for specific registry "type".
+{protocol_name}.registry_map.csv contains configuration for generic "registers". 
+ 
+### csv format:
+https://github.com/HotNoob/PythonProtocolGateway/wiki/Creating-and-Editing-Protocols-%E2%80%90-JSON-%E2%80%90-CSV#csv
+
 
 ## pace_bms_v1.3
 ```
