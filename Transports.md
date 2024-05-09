@@ -11,6 +11,27 @@ or
 
 the section header is dual purpose and acts as naming mechanism for parameters like "bridge"
 
+
+### Reading
+Some transports are Event based, such as MQTT, while others are require active reading. 
+for protocols that require active reading such as ModBus, the scan interval is set via "read_interval"
+
+```
+read_interval = 10
+```
+
+### Writing
+For ambigious sensitive protocols/transports such as ModBus, a safety mechanism is in place to help prevent "bricking" your devices or causing potentially catostrophic damages.
+
+In order to write, the configuration csv file must be at least 90% verifiable. Alternatively a manual verification method will be implemented in the future. This mainly entails that the current values in the writeable register ( probably holding ), be within the value range specified in the csv. 
+
+Finally, to enable writing for a transport:
+```
+write_enabled = true
+```
+
+Finally, to write, "read" data on any bridged transport. In most cases this will likely be MQTT. 
+
 ### Custom Transport
 custom transports can be created by naming them name.custom and creating the appropriate .py file. 
 for example a custom mqtt transport:
