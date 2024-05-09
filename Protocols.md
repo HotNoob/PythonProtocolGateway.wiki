@@ -22,6 +22,11 @@ protocol_version = eg4_v58.custom
 ### csv format:
 https://github.com/HotNoob/PythonProtocolGateway/wiki/Creating-and-Editing-Protocols-%E2%80%90-JSON-%E2%80%90-CSV#csv
 
+## egv_v58
+```
+protocol_version = eg4_v58
+```
+(https://github.com/HotNoob/PythonProtocolGateway/wiki/Devices%5CEG4-to-MQTT)
 
 ## pace_bms_v1.3
 ```
