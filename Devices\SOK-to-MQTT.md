@@ -1,6 +1,6 @@
 ```
 transport=modbus_rtu
-protocol_version=pace_bms
+protocol_version=pace_bms_v1.3
 ```
 
 SOK, jakiper 48v100AH battery and other PACE BMS batteries.
