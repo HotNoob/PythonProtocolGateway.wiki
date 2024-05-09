@@ -18,7 +18,7 @@ Transports using ambigious open ended protocols, such as ModBus, Canbus, or regi
 protocol = v0.14
 ```
 
-see [https://github.com/HotNoob/PythonProtocolGateway/wiki/Protocols] for more on this. 
+see [Protocol Wiki](https://github.com/HotNoob/PythonProtocolGateway/wiki/Protocols) for more on this. 
 
 Other transport protocols such as MQTT, do not require this configuration, as the variable names are provided during transmision and therefore do not need interpretation. 
 
