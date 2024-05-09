@@ -11,6 +11,16 @@ or
 
 the section header is dual purpose and acts as naming mechanism for parameters like "bridge"
 
+## Protocol
+Transports using ambigious open ended protocols, such as ModBus, Canbus, or register / address based protocols require a map to be defined. this is done so in the /protocols/ folder through csv tables. 
+
+```
+protocol = v0.14
+```
+
+see [https://github.com/HotNoob/PythonProtocolGateway/wiki/Protocols] for more on this. 
+
+Other transport protocols such as MQTT, do not require this configuration, as the variable names are provided during transmision and therefore do not need interpretation. 
 
 ### Reading
 Some transports are Event based, such as MQTT, while others are require active reading. 
