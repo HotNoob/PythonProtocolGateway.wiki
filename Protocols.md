@@ -22,26 +22,26 @@ protocol_version = eg4_v58.custom
 ### csv format:
 https://github.com/HotNoob/PythonProtocolGateway/wiki/Creating-and-Editing-Protocols-%E2%80%90-JSON-%E2%80%90-CSV#csv
 
-## protocol_version = egv_v58
+## egv_v58
 ```
 protocol_version = eg4_v58
 ```
 [Devices\EG4 to MQTT](https://github.com/HotNoob/PythonProtocolGateway/wiki/Devices%5CEG4-to-MQTT)
 
-## protocol_version = v0.14
+## v0.14
 ```
 protocol_version = v0.14
 ```
 [Devices\Growatt To MQTT](https://github.com/HotNoob/PythonProtocolGateway/wiki/Devices%5CGrowatt-To-MQTT)
 
-## protocol_version = sigineer_v0.11
+## sigineer_v0.11
 
 ```
 protocol_version = sigineer_v0.11
 ```
 [Devices\Sigineer to MQTT](https://github.com/HotNoob/PythonProtocolGateway/wiki/Devices%5CSigineer-to-MQTT)
 
-## protocol_version = pace_bms_v1.3
+## pace_bms_v1.3
 ```
 transport=modbus_rtu
 protocol_version=pace_bms
