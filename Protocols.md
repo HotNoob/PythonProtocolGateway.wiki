@@ -26,7 +26,7 @@ https://github.com/HotNoob/PythonProtocolGateway/wiki/Creating-and-Editing-Proto
 ```
 protocol_version = eg4_v58
 ```
-![Devices\EG4 to MQTT](https://github.com/HotNoob/PythonProtocolGateway/wiki/Devices%5CEG4-to-MQTT)
+[Devices\EG4 to MQTT](https://github.com/HotNoob/PythonProtocolGateway/wiki/Devices%5CEG4-to-MQTT)
 
 ## pace_bms_v1.3
 ```
