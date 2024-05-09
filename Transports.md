@@ -134,6 +134,20 @@ holding_register_prefix =
 input_register_prefix = 
 ```
 
+## MQTT Read
+mqtt "reads" data via the "write" topic. 
+data that is "read" on the mqtt transport is "written" on any bridged transports. 
+i know... confusing :P
+
+during the initialization process, MQTT subscribes to "write enabled" variables / topics, based on the bridged transport's protocol. 
+the writable topics are given a prefix of "/write/"
+```
+{base topic}/write/{variable name}
+```
+
+## MQTT Write
+by default mqtt writes data from the bridged transport. 
+
 # ModBus_RTU
 ```
 ###required
