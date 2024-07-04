@@ -38,7 +38,7 @@ Defines the expected data type for the register / map entry
 Register defines the location or for other protocols the main command / id. 
 The registers are defined in decimal form. a prefix of "x" is acceptable for hexadecimal. 
 
-For **ASCII**, register ranges can be defined:
+For **ASCII** or other MultiRegister Data Types, register ranges can be defined:
 ```
 7~14
 ```
