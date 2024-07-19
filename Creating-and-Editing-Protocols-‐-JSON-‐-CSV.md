@@ -30,6 +30,7 @@ Defines the expected data type for the register / map entry
 | INT | A four byte ( 32 bit ) signed number (positive or negative)
 | 16BIT_FLAGS | two bytes split into 16 bits, each bit represents on/off flag which is defined as b#. this will translate into 16x 0/1s if no "codes" are defined. 
 | 8BIT_FLAGS | A single byte split into 8 bit flags. see 16BIT_FLAGS
+| 32BIT_FLAGS | four bytes split into 32 bit flags. see 16BIT_FLAGS
 | #bit | A unsigned number comprised of # of bits. for example, 3bit is a 3 bit positive number (0 to 7). 
 | ASCII | ascii text representation of data.
 | ASCII.# | for protocols with an undefined "registry" size, the length can be specified. ie: ASCII.7 will return a 7 character long string. 
