@@ -17,12 +17,14 @@
 Follow configuration example for ModBus RTU to MQTT
 https://github.com/HotNoob/PythonProtocolGateway/wiki/Configuration-Examples#modbus-rtu-to-mqtt
 
+****confirmed working for EG4 6000XP, EG4 18Kpv
 ```
 protocol_version = eg4_v58
 baud = 19200
 ```
 
-### EG4_3000EHV inverters
+****confirmed working for EG4 3000EHV inverters
 ```
 protocol_version = eg4_3000ehv_v1
 ```
+
