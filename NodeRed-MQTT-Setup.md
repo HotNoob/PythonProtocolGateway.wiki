@@ -79,4 +79,4 @@ Use sudo and your favorite editor to edit `/etc/nginx/sites-enabled/default`. ju
 You should now be able to browse to [Solar.local/Home](http://solar.local/Home/)
 
 ---
-source: https://github.com/yNosGR/PythonProtocolGateway/tree/NodeRed_howto
+source: https://github.com/yNosGR/PythonProtocolGateway/blob/NodeRed_howto/NodeRed.MD
