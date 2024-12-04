@@ -1,1 +1,3 @@
-PythonProtocolGateway
+for up to date "wiki"
+See:
+https://github.com/HotNoob/PythonProtocolGateway/tree/main/documentation
